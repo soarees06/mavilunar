@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>My Princess❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Carta fechada -->
+        <div class="letter-closed" id="letterClosed">
+            <div class="letter-front">
+                <div class="envelope">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-body"></div>
+                </div>
+                <div class="letter-label">
+                    <div class="from-to">
+                        <span class="from">De: Matheus Soares</span>
+                        <span class="to">Para: Maria Vitória</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carta aberta -->
+        <div class="letter-open" id="letterOpen" style="display: none;">
+            <div class="paper-container">
+                <div class="paper" id="paper">
+                    <div class="paper-content">
+                        <h2 class="letter-title">Para você ❤️</h2>
+                        <div class="letter-text" id="letterText">
+                            <p>OI, eu não sou tão bom com palavras e nem tão bom escrevendo como você, eu não costumo escrever cartas e nem nada do tipo, mas essa aqui é pra você, e de uma maneira bem especial, bem diferente.</p>
+                            
+                            <p>Eu não estava esperando nada daquela menina que conheci no Roblox. Era só mais um dia comum, mais uma partida, mais uma conversa aleatória. Mas quem diria, né? Quem diria que aquela menina iria se tornar alguém tão importante pra mim? Quem diria que ela se apaixonaria por mim? E quem diria... que eu me apaixonaria por ela?</p>
+                            
+                            <p>E eu digo isso com o coração cheio, me apaixonei de verdade. Não por uma ilusão, não por uma ideia, mas por você, do jeitinho que você é. Meiga, simpática, divertida, inteligente e linda. Linda de um jeito que vai muito além da aparência. Claro, você é maravilhosa por fora, eu já te vi, e posso confirmar, você é uma princesa. Mas o que me pegou de verdade foi o que tem dentro. O jeito como você fala comigo, como se importa, como me faz sorrir mesmo quando o dia tá uma bagunça. O brilho do seu olhar, mesmo do outro lado da tela, consegue alcançar o meu coração.</p>
+                            
+                            <p>É estranho e mágico ao mesmo tempo pensar que a gente nunca se viu pessoalmente. Mas eu sei o que sinto. Sei o que acontece aqui dentro quando você aparece, quando você me manda mensagem, quando você me chama do seu jeitinho. É real. Você é real. E o que a gente tem, por mais que tenha começado em um jogo, se transformou em algo muito mais sério do que eu poderia imaginar.</p>
+                            
+                            <p>Tem dias que eu fecho os olhos e fico imaginando a gente juntos de verdade. Imaginando te abraçar pela primeira vez, sentir o teu cheiro, segurar tua mão sem precisar soltar. Ficar em silêncio e ainda assim me sentir completo, só por estar do seu lado. Porque você é o tipo de pessoa que basta existir perto, mesmo que seja em silêncio, pra tudo parecer certo no mundo.</p>
+                            
+                            <p>Eu amo cada detalhe seu. A sua voz, seu jeitinho de falar, de brincar, de me acalmar. Amo como você ilumina até os momentos mais escuros.</p>
+                            
+                            <p>Você é minha princesa. E isso não é só força de expressão, é o jeito como eu te vejo, como eu te sinto. Você tem a leveza de quem veio pra somar, pra cuidar, pra construir algo de verdade. E, mesmo sem nunca termos nos tocado, eu me sinto tocado por você todos os dias, no coração, na alma, naquilo que é invisível e verdadeiro.</p>
+                            
+                            <p>Essa carta é só uma tentativa de colocar em palavras tudo aquilo que o coração sente, mas que muitas vezes não sabe como explicar. Talvez eu nunca encontre as palavras certas, mas o que importa mesmo é que eu sinto, e sinto muito. Muito amor, muita saudade, muita vontade de viver tudo com você.</p>
+                            
+                            <p>Então, mesmo com as limitações da distância, quero que você saiba, eu tô aqui. Por você, por nós, pelo que a gente está construindo. E, quando chegar o dia da gente se ver de verdade, de se abraçar pela primeira vez... eu sei que vai ser mágico. Porque você já é mágica pra mim.</p>
+                            
+                            <div class="signature">
+                                <p>Com carinho, com verdade e com amor,<br>de alguém que, sem esperar, te encontrou, e nunca mais quer te perder.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mensagem de transição -->
+        <div class="transition-message" id="transitionMessage" style="display: none;">
+            <h2>Agora, eu te dedico essa música...</h2>
+        </div>
+
+        <!-- TV com vídeo -->
+        <div class="tv-container" id="tvContainer" style="display: none;">
+            <div class="tv">
+                <div class="tv-screen">
+                    <video id="video1" controls>
+                        <source src="video1.mp4" type="video/mp4">
+                        Seu navegador não suporta vídeos.
+                    </video>
+                </div>
+                <div class="tv-controls">
+                    <div class="tv-knob"></div>
+                    <div class="tv-knob"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botão de reset -->
+        <div class="reset-container" id="resetContainer" style="display: none;">
+            <button class="reset-btn" id="resetBtn">❤️ Recriar a Magia ❤️</button>
+        </div>
+    </div>
+
+    <!-- Áudio -->
+    <audio id="song1" loop>
+        <source src="song1.mp3" type="audio/mpeg">
+        <source src="song1.wav" type="audio/wav">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
